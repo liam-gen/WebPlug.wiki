@@ -1,0 +1,1 @@
+© 2022 [WebPlug](https://webplugin.tk). &nbsp;&nbsp;&nbsp;&nbsp;[Website](https://webplugin.tk)&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;[Documentation](https://docs.webplugin.tk)&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;[GitHub](https://webplugin.tk/github)&nbsp;&nbsp;&nbsp;&nbsp; - &nbsp;&nbsp;&nbsp;&nbsp;[Discord](https://webplugin.tk/discord)
